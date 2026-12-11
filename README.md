@@ -10,12 +10,12 @@
 
 ## Bảng Thông Số Thực Nghiệm Bếp Lễ & Định Mức Niêm Yết 2027
 
-| Hạng Mục / Gói Lễ | Định Lượng & Quy Cách Kỹ Thuật | Mức Giá Trước VAT | Mức Giá Gồm VAT 8% |
+| Hạng Mục / Gói Lễ | Định Lượng & Quy Cách Kỹ Thuật | Mức Giá Trước VAT | Mức Giá Gồm VAT tách 0%/5%/8%/10% |
 |---|---|---|---|
 | Mâm Cúng Ông Công Ông Táo (23 Chạp) | Xôi gấc 2 lửa 500g, chè trôi nước, cá chép đỏ sống khỏe, bộ mũ áo Táo Quân | 1.337.000đ – 4.922.000đ | 1.443.960đ – 5.315.760đ |
 | Mâm Cúng Tất Niên Gia Đình & Công Ty | Gà trống ta cánh tiên luộc 78–82°C (1.5–1.7kg), xôi gấc đỏ tự nhiên, heo quay da giòn | 1.750.000đ – 7.235.000đ | 1.890.000đ – 7.813.800đ |
 | Mâm Cúng Giao Thừa Ngoài Trời Đêm 30 | Bài trí Đông Bình Tây Quả hướng Bắc/Đông, đèn cầy ly chống gió, nhang trầm ít khói | 1.679.000đ – 5.799.000đ | 1.813.320đ – 6.262.920đ |
-| Mâm Cúng Khai Trương Đầu Năm Đinh Mùi | Bộ Tam Sên chuẩn gram, trái cây ngũ quả VietGAP, xuất hóa đơn điện tử VAT 8% B2B | 2.068.000đ – 6.573.000đ | 2.233.440đ – 7.098.840đ |
+| Mâm Cúng Khai Trương Đầu Năm Đinh Mùi | Bộ Tam Sên chuẩn gram, trái cây ngũ quả VietGAP, xuất hóa đơn GTGT điện tử tách 0%/5%/8%/10% B2B | 2.068.000đ – 6.573.000đ | 2.233.440đ – 7.098.840đ |
 
 ## Thông Tin Pháp Nhân & Bếp Trung Tâm
 
