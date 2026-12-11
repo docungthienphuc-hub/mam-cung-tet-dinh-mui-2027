@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://docungthienphuc-hub.github.io/mam-cung-tet-dinh-mui-2027/sitemap.xml
